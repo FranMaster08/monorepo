@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>f8cfda57-af1b-4b11-abac-2c45da765629</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Application/" />
+    <Folder Include="Application/External/" />
+    <Folder Include="Application/Features/" />
+    <Folder Include="Domain/" />
+    <Folder Include="Domain/Entities/" />
+    <Folder Include="Domain/Entities/Transaction/" />
+    <Folder Include="External/" />
+    <Folder Include="Persistence/" />
+    <Folder Include="Persistence/database/" />
+  </ItemGroup>
+</Project>
